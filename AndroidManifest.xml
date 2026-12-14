@@ -56,6 +56,12 @@
                 android:readPermission="android.permission.READ_CALENDAR"
                 android:writePermission="android.permission.WRITE_CALENDAR" />
 
+        <!-- Calendar Scopes: apps with Calendar Scopes enabled are redirected here -->
+        <provider android:name=".ScopedCalendarProvider"
+                android:authorities="com.android.calendar.scoped"
+                android:multiprocess="false"
+                android:exported="true" />
+
         <receiver android:name="CalendarReceiver"
             android:exported="true">
             <intent-filter>

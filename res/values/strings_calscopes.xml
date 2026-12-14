@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Calendar Scopes, shown in the list of allowed events in PermissionController -->
+    <string name="calscopes_untitled_event">(No title)</string>
+</resources>
